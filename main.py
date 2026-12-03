@@ -1,15 +1,16 @@
-import os
 import sqlite3
-
+import os
 
 def create_database():
     if os.path.exists("students.db"):
         os.remove("students.db")
 
+    sqlite3.connect()
 
-    conn = sqlite3.connect("students.db")
-    cursor = conn.cursor()
-    return conn, cursor
 
 def main():
-    conn, corsor = create_database()
+    print("sql with python")
+
+
+if __name__ == "__main__":
+    main()
